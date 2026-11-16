@@ -1,6 +1,6 @@
-# Dokumentasi Resmi: E-Book E-Commerce & SPK SAW
-
 <img width="1024" height="434" alt="banner" src="https://github.com/user-attachments/assets/19c1b169-8e97-4669-b68a-883348054b5d" />
+
+# Dokumentasi Resmi: E-Book E-Commerce & SPK SAW
 
 Selamat datang di Wiki repositori **ebook-ecommerce**! Halaman ini berisi panduan teknis, arsitektur sistem, dan dokumentasi alur kerja proyek **Platform E-Commerce E-Book B2C** yang terintegrasi dengan **Sistem Pendukung Keputusan (SPK)** berbasis metode *Simple Additive Weighting* (SAW).
 
